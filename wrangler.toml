@@ -5,4 +5,4 @@ compatibility_date = "2026-12-19"
 [[d1_databases]]
 binding = "DB"
 database_name = "evobanana-access"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "b51f4a04-0005-4dc1-94f0-79a418e4fc24"
