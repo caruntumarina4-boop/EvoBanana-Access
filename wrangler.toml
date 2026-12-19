@@ -1,5 +1,5 @@
 name = "evobanana-access"
-main = "src/index.js"
+main = "index.js"
 compatibility_date = "2026-12-19"
 
 [[d1_databases]]
